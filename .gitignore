@@ -1,0 +1,16 @@
+.env
+.env.local
+*.db
+backend/data/
+__pycache__/
+.venv/
+.pytest_cache/
+node_modules/
+.next/
+
+*.tsbuildinfo
+*.log
+.claude/
+.DS_Store
+Thumbs.db
+.env.prod
